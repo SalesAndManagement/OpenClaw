@@ -55,20 +55,10 @@ Core/
 Users/
 vendor/
 
-# Needed for building the Canvas A2UI bundle during Docker image builds.
-# Keep the rest of apps/ and vendor/ excluded to avoid a large build context.
-# Needed for building the Canvas A2UI bundle during Docker image builds.
-# Тимчасово вимкнено, бо build падає на resource exhaustion.
-# !apps/shared/
-# !apps/shared/OpenClawKit/
-# !apps/shared/OpenClawKit/Sources/
-# !apps/shared/OpenClawKit/Sources/OpenClawKit/
-# !apps/shared/OpenClawKit/Sources/OpenClawKit/Resources/
-# !apps/shared/OpenClawKit/Sources/OpenClawKit/Resources/tool-display.json
-# !apps/shared/OpenClawKit/Tools/
-# !apps/shared/OpenClawKit/Tools/CanvasA2UI/
-# !apps/shared/OpenClawKit/Tools/CanvasA2UI/**
-# !vendor/a2ui/
-# !vendor/a2ui/renderers/
-# !vendor/a2ui/renderers/lit/
-# !vendor/a2ui/renderers/lit/**
+# Keep only the minimal shared resource needed by src/ui/tool-display.ts.
+!apps/shared/
+!apps/shared/OpenClawKit/
+!apps/shared/OpenClawKit/Sources/
+!apps/shared/OpenClawKit/Sources/OpenClawKit/
+!apps/shared/OpenClawKit/Sources/OpenClawKit/Resources/
+!apps/shared/OpenClawKit/Sources/OpenClawKit/Resources/tool-display.json
